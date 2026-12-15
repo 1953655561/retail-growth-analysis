@@ -1,0 +1,217 @@
+
+==============================================================================
+[1/5] 清洗 Online Retail II (src/clean.py)
+==============================================================================
+== 清洗日志 ==
+原始两 sheet 合计: 1,067,371 行 ({'Year 2010-2011': 541910, 'Year 2009-2010': 525461})
+  规则1 两sheet重叠期(sheet1的2010-12)            -  22,523 行
+  规则2 整行完全重复                               -  11,812 行
+  规则3 取消单(C开头)                             -  19,104 行
+  规则4 Quantity<=0                          -   3,393 行
+  规则5 UnitPrice<=0                         -   2,626 行
+  规则6 CustomerID缺失                         - 228,488 行
+  规则7 Description缺失                        -       0 行
+  规则8 非商品行(POST/M/BANK CHARGES等)           -   2,848 行
+清洗后: 776,577 行 (保留 72.8%)，共剔除 290,794 行
+覆盖: 2009-12-01 07:45:00 ~ 2011-12-09 12:50:00 | 36,594 张发票 | 5,852 位客户 | 4,619 个商品 | 41 个国家/地区
+清洗后总销售额(GMV): 17,068,567.97 英镑
+
+==============================================================================
+[2/5] SQL 窗口函数 + pandas 对账 (src/metrics.py)
+==============================================================================
+== 月度经营指标（SQL 输出，前 6 行 + 后 3 行）==
+     ym       gmv  orders  active_customers    aov  gmv_mom_pct    cum_gmv  gmv_rank  gmv_yoy_pct
+2009-12 677916.07    1497               951 452.85          NaN  677916.07         7          NaN
+2010-01 533712.98     959               701 556.53       -21.27 1211629.05        21          NaN
+2010-02 497937.57    1093               771 455.57        -6.70 1709566.62        22          NaN
+2010-03 665973.67    1509              1051 441.33        33.75 2375540.29         8          NaN
+2010-04 585127.43    1315               939 444.96       -12.14 2960667.72        16          NaN
+2010-05 592734.13    1365               965 434.24         1.30 3553401.85        14          NaN
+...
+     ym        gmv  orders  active_customers    aov  gmv_mom_pct     cum_gmv  gmv_rank  gmv_yoy_pct
+2011-09  938752.63    1739              1259 539.82        47.72 14417479.33         5        16.54
+2011-10 1002326.56    1903              1361 526.71         6.77 15419805.89         4        -0.91
+2011-11 1136534.00    2642              1660 430.18        13.39 16556339.89         2        -1.68
+
+== SQL vs pandas 对账 ==
+                                    check    n  max_abs_diff    sql_total  pandas_total   ok
+                          monthly_kpi.gmv   24           0.0  16556339.89   16556339.89 True
+                       monthly_kpi.orders   24           0.0     35818.00      35818.00 True
+             monthly_kpi.active_customers   24           0.0     24889.00      24889.00 True
+                        monthly_kpi.units   24           0.0  10212903.00   10212903.00 True
+                          monthly_kpi.aov   24           0.0     11129.03      11129.03 True
+                         monthly_kpi.arpu   24           0.0     15864.51      15864.51 True
+                  monthly_kpi.gmv_mom_pct   24           0.0       117.93        117.93 True
+               monthly_kpi.orders_mom_pct   24           0.0       126.96        126.96 True
+                  monthly_kpi.aov_mom_pct   24           0.0        14.18         14.18 True
+            monthly_kpi.customers_mom_pct   24           0.0       104.91        104.91 True
+                      monthly_kpi.cum_gmv   24           0.0 194709956.61  194709956.61 True
+                     monthly_kpi.gmv_rank   24           0.0       300.00        300.00 True
+       monthly_new_old.new+old==total_gmv   24           0.0  16556339.89   16556339.89 True
+monthly_new_old.new+old==active_customers   24           0.0     24889.00      24889.00 True
+             customer_summary.n_customers    1           0.0      5824.00       5824.00 True
+             customer_summary.total_spend    1           0.0  16556339.89   16556339.89 True
+                   country_rank.gmv_total   41           0.0  16556339.89   16556339.89 True
+                    product_abc.gmv_total 4618           0.0  16556339.89   16556339.89 True
+             cohort_retention.cohort_size   24           0.0      5824.00       5824.00 True
+对账项: 19 项，全部通过: True
+
+== 核心汇总 ==
+{
+  "gmv_total": 16556339.89,
+  "orders_total": 35818,
+  "customers_total": 5824,
+  "products_total": 4618,
+  "units_total": 10212903,
+  "aov_overall": 462.24,
+  "arpu_overall": 2842.78,
+  "avg_orders_per_customer": 6.15,
+  "repeat_customers": 4177,
+  "repeat_customer_rate": 0.7172,
+  "one_time_customers": 1647,
+  "one_time_share": 0.2828,
+  "top10pct_customers_n": 583,
+  "top10pct_customers_gmv_share": 0.6354
+}
+{
+  "monthly": {
+    "gmv_mean": 689847.5,
+    "gmv_median": 611685.29,
+    "best_month": {
+      "ym": "2010-11",
+      "gmv": 1155978.39,
+      "orders": 2570,
+      "active_customers": 1606,
+      "aov": 449.8
+    },
+    "worst_mom": {
+      "ym": "2010-12",
+      "gmv_mom_pct": -51.11,
+      "gmv": 565199.56
+    },
+    "best_mom": {
+      "ym": "2011-09",
+      "gmv_mom_pct": 47.72,
+      "gmv": 938752.63
+    },
+    "nov_2010": {
+      "gmv": 1155978.39,
+      "orders": 2570.0,
+      "active_customers": 1606.0,
+      "aov": 449.8,
+      "gmv_mom_pct": 14.28
+    },
+    "nov_2011": {
+      "gmv": 1136534.0,
+      "orders": 2642.0,
+      "active_customers": 1660.0,
+      "aov": 430.18,
+      "gmv_mom_pct": 13.39
+    }
+  },
+  "repurchase": {
+    "repeat_rate": 0.7172,
+    "n_repurchase_events": 29994,
+    "mean_gap_days": 52.3,
+    "median_gap_days": 25.0,
+    "p25_gap_days": 7.0,
+    "p75_gap_days": 63.0
+  },
+  "retention": {
+    "m1_weighted_retention": 0.2334,
+    "m1_cohorts_n": 23,
+    "within_3m_repurchase_mean": 0.6404,
+    "within_3m_cohorts_n": 21
+  },
+  "new_old": {
+    "new_customer_share_mean": 0.2429,
+    "new_gmv_share_mean": 0.1803,
+    "new_gmv_share_last12m": 0.0881
+  }
+}
+
+==============================================================================
+[3/5] 因果评估 NSW/LaLonde (src/causal.py)
+==============================================================================
+== 样本 ==
+NSW/LaLonde: 共 445 人，处理组 185（NSW 培训参与者），对照组 260（PSID 非参与者）
+
+== 倾向得分匹配 ==
+logit(ps) 估计: pseudo R2=0.0281, 收敛=True
+匹配: 1:2 有放回最近邻（按 logit 得分降序处理处理组）；卡尺=0.2×sd(logit ps)=0.081
+处理组匹配成功 184/185，未匹配 1，用到对照 166 人，共 365 对
+
+== 平衡性检验（标准化偏差 %）==
+covariate  mean_treat_before  mean_control_before  bias_before_pct  mean_treat_after  mean_control_after  bias_after_pct
+      age              25.82                25.05            10.73             25.78               25.53            3.62
+     educ              10.35                10.09            14.12             10.33               10.21            5.89
+    black               0.84                 0.83             4.39              0.85                0.87           -3.93
+     hisp               0.06                 0.11           -17.46              0.06                0.06           -1.14
+     marr               0.19                 0.15             9.36              0.19                0.18            0.70
+ nodegree               0.71                 0.83           -30.40              0.72                0.74           -5.53
+     re74            2095.57              2107.03            -0.22           2047.07             1892.02            3.19
+     re75            1532.06              1266.91             8.39           1430.67             1701.23           -8.16
+匹配前最大|偏差|=30.4%，匹配后最大|偏差|=8.16%（阈值 10%），匹配后>10% 的协变量数=0
+
+== 平行趋势 / 前测 ==
+year period  treated_matched  control_matched  treated_all  control_all
+re74    pre          2047.07          1892.02      2095.57      2107.03
+re75    pre          1430.67          1701.23      1532.06      1266.91
+re78   post          6314.84          3909.82      6349.14      4554.80
+匹配后 1974→1975 变化: 处理 -616.4，对照 -190.79，差 -425.61
+安慰剂 DID（1974→1975，伪后测 re75）: ATT=-425.61, 聚类SE=244.19, 95%CI=[-904.2137038635703, 52.99816297507573], p=0.0800
+
+== 主估计：匹配后两期 DID（re75→re78）==
+ATT = 2675.57 美元，聚类稳健 SE=523.60，95%CI=[1649.33, 3701.81]，p=0.0000
+bootstrap（1000 次，按匹配组重抽）SE=694.79，95%CI=[1327.21, 4084.31]
+分组均值(加权): {'treat0_post0': 1701.23, 'treat0_post1': 3909.82, 'treat1_post0': 1430.67, 'treat1_post1': 6314.84}
+
+== 安慰剂：随机置换处理标签 ==
+200/200 次有效；伪 ATT 均值=-121.91, sd=834.78, 5~95% 区间=[-1657.04, 1179.26]，双侧 p=0.005
+
+== 效应换算 ==
+DID ATT 占匹配对照组 re78 均值 68.43%，占匹配处理组 re75 均值 187.02%
+PSM 横截面 ATT（仅匹配，不做 DID）= 2405.02，bootstrap 95%CI=[1274.24, 3754.42]
+回归调整 ATT = 2292.00，95%CI=[1381.1, 3202.9]
+
+== 未调整参照 ==
+{"raw_diff_re78": 1794.34, "raw_diff_re78_pct_of_control": 39.39, "naive_did_75_78": 1529.2, "naive_did_pct_of_control_re78": 33.57}
+
+==============================================================================
+[4/5] 生成 10 张图 (src/charts.py)
+==============================================================================
+saved: reports\figures\fig01_monthly_gmv_mom.png
+saved: reports\figures\fig02_orders_vs_aov.png
+saved: reports\figures\fig03_new_vs_old_customers.png
+saved: reports\figures\fig04_cohort_retention_heatmap.png
+saved: reports\figures\fig05_customer_pareto.png
+saved: reports\figures\fig06_country_top10.png
+saved: reports\figures\fig07_parallel_trend_pretrend.png
+saved: reports\figures\fig08_psm_balance_loveplot.png
+saved: reports\figures\fig09_placebo_permutation.png
+saved: reports\figures\fig10_estimates_forest.png
+
+==============================================================================
+[5/5] 报告数字表 + 数据字典 + 报告数字校验 (scripts/make_report.py)
+==============================================================================
+numbers.json: 243 个数字；关键数字表.md / 数据字典.md 已生成
+01_经营分析报告.md: 应出现 100 个数字，缺失 0 个
+02_活动效果评估.md: 应出现 73 个数字，缺失 0 个
+报告数字校验: 通过
+
+==============================================================================
+全部完成，用时 77.2s
+==============================================================================
+产物:
+  - data/processed/transactions.csv
+  - data/processed/cleaning_log.json
+  - data/processed/monthly_kpi.csv
+  - data/processed/reconciliation.csv
+  - data/processed/summary_metrics.json
+  - data/processed/causal_results.json
+  - reports/numbers.json
+  - reports/关键数字表.md
+  - reports/01_经营分析报告.md
+  - reports/02_活动效果评估.md
+  - reports/figures/ (10 张图)
+  - docs/数据字典.md

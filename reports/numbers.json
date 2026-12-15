@@ -1,0 +1,1241 @@
+{
+  "clean.raw_rows": {
+    "display": "1,067,371",
+    "value": 1067371,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.clean_rows": {
+    "display": "776,577",
+    "value": 776577,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.kept_ratio": {
+    "display": "72.8%",
+    "value": 0.7276,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.dropped_total": {
+    "display": "290,794",
+    "value": 290794,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r1_overlap": {
+    "display": "22,523",
+    "value": 22523,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r2_dup": {
+    "display": "11,812",
+    "value": 11812,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r3_cancel": {
+    "display": "19,104",
+    "value": 19104,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r4_qty": {
+    "display": "3,393",
+    "value": 3393,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r5_price": {
+    "display": "2,626",
+    "value": 2626,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r6_cust": {
+    "display": "228,488",
+    "value": 228488,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r7_desc": {
+    "display": "0",
+    "value": 0,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.r8_service": {
+    "display": "2,848",
+    "value": 2848,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.n_invoices_all": {
+    "display": "36,594",
+    "value": 36594,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.n_customers_all": {
+    "display": "5,852",
+    "value": 5852,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "clean.gmv_all": {
+    "display": "17,068,567.97",
+    "value": 17068567.97,
+    "source": "src/clean.py → data/processed/cleaning_log.json"
+  },
+  "overall.gmv_total": {
+    "display": "16,556,339.89",
+    "value": 16556339.89,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.orders_total": {
+    "display": "35,818",
+    "value": 35818,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.customers_total": {
+    "display": "5,824",
+    "value": 5824,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.products_total": {
+    "display": "4,618",
+    "value": 4618,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.units_total": {
+    "display": "10,212,903",
+    "value": 10212903,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.aov_overall": {
+    "display": "462.24",
+    "value": 462.24,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.arpu_overall": {
+    "display": "2,842.78",
+    "value": 2842.78,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.avg_orders_per_customer": {
+    "display": "6.15",
+    "value": 6.15,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.repeat_customers": {
+    "display": "4,177",
+    "value": 4177,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.repeat_rate": {
+    "display": "71.72%",
+    "value": 0.7172,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.one_time_customers": {
+    "display": "1,647",
+    "value": 1647,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.one_time_share": {
+    "display": "28.28%",
+    "value": 0.2828,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.top10_n": {
+    "display": "583",
+    "value": 583,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "overall.top10_share": {
+    "display": "63.54%",
+    "value": 0.6354,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "monthly.gmv_mean": {
+    "display": "689,847.50",
+    "value": 689847.5,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.gmv_median": {
+    "display": "611,685.29",
+    "value": 611685.29,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_ym": {
+    "display": "2010-11",
+    "value": {
+      "ym": "2010-11",
+      "gmv": 1155978.39,
+      "orders": 2570,
+      "active_customers": 1606,
+      "aov": 449.8
+    },
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_gmv": {
+    "display": "1,155,978.39",
+    "value": 1155978.39,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_orders": {
+    "display": "2,570",
+    "value": 2570,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_customers": {
+    "display": "1,606",
+    "value": 1606,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.worst_mom_ym": {
+    "display": "2010-12",
+    "value": {
+      "ym": "2010-12",
+      "gmv_mom_pct": -51.11,
+      "gmv": 565199.56
+    },
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.worst_mom_pct": {
+    "display": "-51.11%",
+    "value": -51.11,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.worst_mom_gmv": {
+    "display": "565,199.56",
+    "value": 565199.56,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_mom_ym": {
+    "display": "2011-09",
+    "value": {
+      "ym": "2011-09",
+      "gmv_mom_pct": 47.72,
+      "gmv": 938752.63
+    },
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_mom_pct": {
+    "display": "+47.72%",
+    "value": 47.72,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.best_mom_gmv": {
+    "display": "938,752.63",
+    "value": 938752.63,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2010_gmv": {
+    "display": "1,155,978.39",
+    "value": 1155978.39,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_gmv": {
+    "display": "1,136,534.00",
+    "value": 1136534.0,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_mom": {
+    "display": "+13.39%",
+    "value": 13.39,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_orders": {
+    "display": "2,642",
+    "value": 2642.0,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_orders_mom": {
+    "display": "+38.83%",
+    "value": 38.83,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_aov": {
+    "display": "430.18",
+    "value": 430.18,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_aov_mom": {
+    "display": "-18.33%",
+    "value": -18.33,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_customers_mom": {
+    "display": "+21.97%",
+    "value": 21.97,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.nov2011_customers": {
+    "display": "1,660",
+    "value": 1660.0,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.oct2011_gmv": {
+    "display": "1,002,326.56",
+    "value": 1002326.56,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.sep2011_customers_mom": {
+    "display": "+34.94%",
+    "value": 34.94,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.sep2011_gmv": {
+    "display": "938,752.63",
+    "value": 938752.63,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.sep2011_aov": {
+    "display": "539.82",
+    "value": 539.82,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.dec2010_orders_mom": {
+    "display": "-45.76%",
+    "value": -45.76,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.dec2010_customers_mom": {
+    "display": "-44.96%",
+    "value": -44.96,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.dec2010_aov_mom": {
+    "display": "-9.86%",
+    "value": -9.86,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "dec.nov2011_growth": {
+    "display": "12.57%",
+    "value": 12.57,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.nov2011_customers_pp": {
+    "display": "19.86 pp",
+    "value": 19.86,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.nov2011_freq_pp": {
+    "display": "12.95 pp",
+    "value": 12.95,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.nov2011_aov_pp": {
+    "display": "-20.24 pp",
+    "value": -20.24,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.sep2011_growth": {
+    "display": "39.01%",
+    "value": 39.01,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.sep2011_customers_pp": {
+    "display": "29.97 pp",
+    "value": 29.97,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.sep2011_freq_pp": {
+    "display": "1.70 pp",
+    "value": 1.7,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.sep2011_aov_pp": {
+    "display": "7.35 pp",
+    "value": 7.35,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.dec2010_growth": {
+    "display": "-71.55%",
+    "value": -71.55,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.dec2010_customers_pp": {
+    "display": "-59.70 pp",
+    "value": -59.7,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "dec.dec2010_aov_pp": {
+    "display": "-10.38 pp",
+    "value": -10.38,
+    "source": "src/metrics.py → data/processed/monthly_decomposition.csv"
+  },
+  "yoy.gmv_2010": {
+    "display": "7,653,424.26",
+    "value": 7653424.26,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.gmv_2011": {
+    "display": "7,659,800.00",
+    "value": 7659800.0,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.gmv_pct": {
+    "display": "+0.08%",
+    "value": 0.08,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_2010": {
+    "display": "3,288",
+    "value": 3288,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_2011": {
+    "display": "1,509",
+    "value": 1509,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_pct": {
+    "display": "-54.11%",
+    "value": -54.11,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.orders_2010": {
+    "display": "16,695",
+    "value": 16695,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.orders_2011": {
+    "display": "16,232",
+    "value": 16232,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_gmv_share_2010": {
+    "display": "19.73%",
+    "value": 0.1973,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_gmv_share_2011": {
+    "display": "9.11%",
+    "value": 0.0911,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_gmv_2010": {
+    "display": "1,509,934.56",
+    "value": 1509934.56,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.new_gmv_2011": {
+    "display": "697,780.38",
+    "value": 697780.38,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.old_gmv_2010": {
+    "display": "6,143,489.70",
+    "value": 6143489.7,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "yoy.old_gmv_2011": {
+    "display": "6,962,019.62",
+    "value": 6962019.62,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "newold.new_customer_share_mean": {
+    "display": "24.29%",
+    "value": 0.2429,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "newold.new_gmv_share_mean": {
+    "display": "18.03%",
+    "value": 0.1803,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "newold.new_gmv_share_last12m": {
+    "display": "8.81%",
+    "value": 0.0881,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "repurchase.n_events": {
+    "display": "29,994",
+    "value": 29994,
+    "source": "src/metrics.py → sql/01_用户指标底表.sql (order_gap_overall)"
+  },
+  "repurchase.mean_gap": {
+    "display": "52.3 天",
+    "value": 52.3,
+    "source": "src/metrics.py → sql/01_用户指标底表.sql (order_gap_overall)"
+  },
+  "repurchase.median_gap": {
+    "display": "25.0 天",
+    "value": 25.0,
+    "source": "src/metrics.py → sql/01_用户指标底表.sql (order_gap_overall)"
+  },
+  "repurchase.p25_gap": {
+    "display": "7.0 天",
+    "value": 7.0,
+    "source": "src/metrics.py → sql/01_用户指标底表.sql (order_gap_overall)"
+  },
+  "repurchase.p75_gap": {
+    "display": "63.0 天",
+    "value": 63.0,
+    "source": "src/metrics.py → sql/01_用户指标底表.sql (order_gap_overall)"
+  },
+  "retention.m1": {
+    "display": "23.34%",
+    "value": 0.2334,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "retention.m1_cohorts": {
+    "display": "23",
+    "value": 23,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "retention.rep3": {
+    "display": "64.04%",
+    "value": 0.6404,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "retention.rep3_cohorts": {
+    "display": "21",
+    "value": 21,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.uk_share": {
+    "display": "83.47%",
+    "value": 0.8347,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.uk_gmv": {
+    "display": "13,819,429.29",
+    "value": 13819429.29,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.top5_share": {
+    "display": "94.32%",
+    "value": 0.9432,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.nonuk1_EIRE": {
+    "display": "3.50%",
+    "value": 0.035,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.nonuk2_Netherlands": {
+    "display": "3.25%",
+    "value": 0.0325,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.nonuk3_Germany": {
+    "display": "2.27%",
+    "value": 0.0227,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.nonuk4_France": {
+    "display": "1.83%",
+    "value": 0.0183,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "country.nonuk5_Australia": {
+    "display": "1.01%",
+    "value": 0.0101,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.abc_a_n": {
+    "display": "1,007",
+    "value": 1007,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.abc_b_n": {
+    "display": "1,222",
+    "value": 1222,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.abc_c_n": {
+    "display": "2,389",
+    "value": 2389,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.abc_a_share": {
+    "display": "79.99%",
+    "value": 0.7999,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.top1_code": {
+    "display": "22423",
+    "value": {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "gmv": 273123.97,
+      "gmv_rank": 1
+    },
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.top1_desc": {
+    "display": "REGENCY CAKESTAND 3 TIER",
+    "value": {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "gmv": 273123.97,
+      "gmv_rank": 1
+    },
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.top1_gmv": {
+    "display": "273,123.97",
+    "value": 273123.97,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "product.top10_share": {
+    "display": "7.62%",
+    "value": 0.0762,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "decile.top1_share": {
+    "display": "63.54%",
+    "value": 0.6354,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "decile.top2_share": {
+    "display": "76.96%",
+    "value": 0.7696,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "decile.bottom50_share": {
+    "display": "6.54%",
+    "value": 0.0654,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "decile.top1_customers": {
+    "display": "583",
+    "value": 583,
+    "source": "src/metrics.py → data/processed/summary_metrics.json"
+  },
+  "coverage.dec2010_days": {
+    "display": "20",
+    "value": 20,
+    "source": "data/processed/transactions.csv"
+  },
+  "coverage.dec2010_last_date": {
+    "display": "12-23",
+    "value": "2010-12-23",
+    "source": "data/processed/transactions.csv"
+  },
+  "cohort.m1_2009_12": {
+    "display": "35.02%",
+    "value": 0.3502,
+    "source": "src/metrics.py → data/processed/cohort_retention.csv"
+  },
+  "cohort.size_2009_12": {
+    "display": "951",
+    "value": 951,
+    "source": "src/metrics.py → data/processed/cohort_retention.csv"
+  },
+  "cohort.m1_2010_12": {
+    "display": "9.21%",
+    "value": 0.0921,
+    "source": "src/metrics.py → data/processed/cohort_retention.csv"
+  },
+  "cohort.size_2010_12": {
+    "display": "76",
+    "value": 76,
+    "source": "src/metrics.py → data/processed/cohort_retention.csv"
+  },
+  "monthly.aov_2011_01": {
+    "display": "572.41",
+    "value": 572.41,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "monthly.aov_2011_09": {
+    "display": "539.82",
+    "value": 539.82,
+    "source": "src/metrics.py → data/processed/monthly_kpi.csv"
+  },
+  "sql.window_calls": {
+    "display": "44",
+    "value": 44,
+    "source": "sql/*.sql 中 'OVER (' 出现次数"
+  },
+  "sql.window_calls_01": {
+    "display": "20",
+    "value": 20,
+    "source": "sql/01_用户指标底表.sql"
+  },
+  "sql.window_calls_02": {
+    "display": "24",
+    "value": 24,
+    "source": "sql/02_月度经营.sql"
+  },
+  "sql.numbered_groups": {
+    "display": "16",
+    "value": 16,
+    "source": "sql/*.sql 中 [W1]-[W16] 编号"
+  },
+  "recon.n_checks": {
+    "display": "19",
+    "value": 19,
+    "source": "data/processed/reconciliation.csv"
+  },
+  "recon.max_abs_diff": {
+    "display": "0.00",
+    "value": 0.0,
+    "source": "data/processed/reconciliation.csv"
+  },
+  "causal.n_total": {
+    "display": "445",
+    "value": 445,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_treated": {
+    "display": "185",
+    "value": 185,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_control": {
+    "display": "260",
+    "value": 260,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.ps_r2": {
+    "display": "0.0281",
+    "value": 0.02810917705765259,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.caliper": {
+    "display": "0.081",
+    "value": 0.081,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_matched_treated": {
+    "display": "184",
+    "value": 184,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_unmatched": {
+    "display": "1",
+    "value": 1,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_unique_controls": {
+    "display": "166",
+    "value": 166,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_pairs": {
+    "display": "365",
+    "value": 365,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_max": {
+    "display": "30.40%",
+    "value": 30.4,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_max": {
+    "display": "8.16%",
+    "value": 8.16,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_gt10_after": {
+    "display": "0",
+    "value": 0,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_age": {
+    "display": "10.73%",
+    "value": 10.73,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_age": {
+    "display": "3.62%",
+    "value": 3.62,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_age": {
+    "display": "25.78",
+    "value": 25.78,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_age": {
+    "display": "25.53",
+    "value": 25.53,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_age": {
+    "display": "25.82",
+    "value": 25.82,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_age": {
+    "display": "25.05",
+    "value": 25.05,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_educ": {
+    "display": "14.12%",
+    "value": 14.12,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_educ": {
+    "display": "5.89%",
+    "value": 5.89,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_educ": {
+    "display": "10.33",
+    "value": 10.33,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_educ": {
+    "display": "10.21",
+    "value": 10.21,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_educ": {
+    "display": "10.35",
+    "value": 10.35,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_educ": {
+    "display": "10.09",
+    "value": 10.09,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_black": {
+    "display": "4.39%",
+    "value": 4.39,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_black": {
+    "display": "-3.93%",
+    "value": -3.93,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_black": {
+    "display": "0.85",
+    "value": 0.85,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_black": {
+    "display": "0.87",
+    "value": 0.87,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_black": {
+    "display": "0.84",
+    "value": 0.84,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_black": {
+    "display": "0.83",
+    "value": 0.83,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_hisp": {
+    "display": "-17.46%",
+    "value": -17.46,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_hisp": {
+    "display": "-1.14%",
+    "value": -1.14,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_hisp": {
+    "display": "0.06",
+    "value": 0.06,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_hisp": {
+    "display": "0.06",
+    "value": 0.06,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_hisp": {
+    "display": "0.06",
+    "value": 0.06,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_hisp": {
+    "display": "0.11",
+    "value": 0.11,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_marr": {
+    "display": "9.36%",
+    "value": 9.36,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_marr": {
+    "display": "0.70%",
+    "value": 0.7,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_marr": {
+    "display": "0.19",
+    "value": 0.19,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_marr": {
+    "display": "0.18",
+    "value": 0.18,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_marr": {
+    "display": "0.19",
+    "value": 0.19,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_marr": {
+    "display": "0.15",
+    "value": 0.15,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_nodegree": {
+    "display": "-30.40%",
+    "value": -30.4,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_nodegree": {
+    "display": "-5.53%",
+    "value": -5.53,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_nodegree": {
+    "display": "0.72",
+    "value": 0.72,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_nodegree": {
+    "display": "0.74",
+    "value": 0.74,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_nodegree": {
+    "display": "0.71",
+    "value": 0.71,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_nodegree": {
+    "display": "0.83",
+    "value": 0.83,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_re74": {
+    "display": "-0.22%",
+    "value": -0.22,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_re74": {
+    "display": "3.19%",
+    "value": 3.19,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_re74": {
+    "display": "2047.07",
+    "value": 2047.07,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_re74": {
+    "display": "1892.02",
+    "value": 1892.02,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_re74": {
+    "display": "2095.57",
+    "value": 2095.57,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_re74": {
+    "display": "2107.03",
+    "value": 2107.03,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_before_re75": {
+    "display": "8.39%",
+    "value": 8.39,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.bias_after_re75": {
+    "display": "-8.16%",
+    "value": -8.16,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_treat_re75": {
+    "display": "1430.67",
+    "value": 1430.67,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_after_control_re75": {
+    "display": "1701.23",
+    "value": 1701.23,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_treat_re75": {
+    "display": "1532.06",
+    "value": 1532.06,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.mean_before_control_re75": {
+    "display": "1266.91",
+    "value": 1266.91,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.att": {
+    "display": "2,675.57",
+    "value": 2675.571993924573,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.se": {
+    "display": "523.60",
+    "value": 523.6005043283322,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.ci_low": {
+    "display": "1,649.33",
+    "value": 1649.333863154033,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.ci_high": {
+    "display": "3,701.81",
+    "value": 3701.810124695113,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.p": {
+    "display": "0.0000",
+    "value": 3.2224539532194165e-07,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.boot_se": {
+    "display": "694.79",
+    "value": 694.79,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.boot_low": {
+    "display": "1,327.21",
+    "value": 1327.21,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.boot_high": {
+    "display": "4,084.31",
+    "value": 4084.31,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.t0p0": {
+    "display": "1,701.23",
+    "value": 1701.23,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.t0p1": {
+    "display": "3,909.82",
+    "value": 3909.82,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.t1p0": {
+    "display": "1,430.67",
+    "value": 1430.67,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.t1p1": {
+    "display": "6,314.84",
+    "value": 6314.84,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.treat_change": {
+    "display": "-616.40",
+    "value": -616.4,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.control_change": {
+    "display": "-190.79",
+    "value": -190.79,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.gap": {
+    "display": "-425.61",
+    "value": -425.61,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_att": {
+    "display": "-425.61",
+    "value": -425.61,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_se": {
+    "display": "244.19",
+    "value": 244.19,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_ci_low": {
+    "display": "-904.21",
+    "value": -904.2137038635703,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_ci_high": {
+    "display": "53.00",
+    "value": 52.99816297507573,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_p": {
+    "display": "0.0800",
+    "value": 0.08,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_boot_low": {
+    "display": "-1,054.33",
+    "value": -1054.33,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.placebo_boot_high": {
+    "display": "181.46",
+    "value": 181.46,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_treat_re74": {
+    "display": "2,047.07",
+    "value": 2047.07,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_control_re74": {
+    "display": "1,892.02",
+    "value": 1892.02,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_treat_re75": {
+    "display": "1,430.67",
+    "value": 1430.67,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_control_re75": {
+    "display": "1,701.23",
+    "value": 1701.23,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_treat_re78": {
+    "display": "6,314.84",
+    "value": 6314.84,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "pt.matched_control_re78": {
+    "display": "3,909.82",
+    "value": 3909.82,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.n_valid": {
+    "display": "200",
+    "value": 200,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.mean": {
+    "display": "-121.91",
+    "value": -121.91,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.sd": {
+    "display": "834.78",
+    "value": 834.78,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.p05": {
+    "display": "-1,657.04",
+    "value": -1657.04,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.p95": {
+    "display": "1,179.26",
+    "value": 1179.26,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "perm.p": {
+    "display": "0.005",
+    "value": 0.005,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.controls_per_used": {
+    "display": "2.20",
+    "value": 2.2,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_above_control_max": {
+    "display": "4",
+    "value": 4,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.n_gt10_before": {
+    "display": "4",
+    "value": 4,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.ps_treat_min": {
+    "display": "0.2379",
+    "value": 0.2379,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.ps_treat_max": {
+    "display": "0.6756",
+    "value": 0.6756,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.ps_ctrl_min": {
+    "display": "0.1948",
+    "value": 0.1948,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "causal.ps_ctrl_max": {
+    "display": "0.6433",
+    "value": 0.6433,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.treat_change": {
+    "display": "4,884.17",
+    "value": 4884.17,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "did.control_change": {
+    "display": "2,208.59",
+    "value": 2208.59,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "eff.pct_control_re78": {
+    "display": "68.43%",
+    "value": 68.43,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "eff.pct_treat_re75": {
+    "display": "187.02%",
+    "value": 187.02,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.att": {
+    "display": "2,405.02",
+    "value": 2405.02,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.ci_low": {
+    "display": "1,274.24",
+    "value": 1274.24,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.ci_high": {
+    "display": "3,754.42",
+    "value": 3754.42,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.reg_att": {
+    "display": "2,292.00",
+    "value": 2292.0,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.reg_ci_low": {
+    "display": "1,381.10",
+    "value": 1381.1,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "psm.reg_ci_high": {
+    "display": "3,202.90",
+    "value": 3202.9,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "naive.raw_diff": {
+    "display": "1,794.34",
+    "value": 1794.34,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "naive.raw_pct": {
+    "display": "39.39%",
+    "value": 39.39,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "naive.did": {
+    "display": "1,529.20",
+    "value": 1529.2,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  },
+  "naive.did_pct": {
+    "display": "33.57%",
+    "value": 33.57,
+    "source": "src/causal.py → data/processed/causal_results.json"
+  }
+}

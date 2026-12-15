@@ -1,0 +1,12 @@
+# 原始数据（47MB xlsx / 45MB zip）不入库；用 python src/clean.py 前先下载
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.json
+data/processed/*.parquet
+reports/run_info.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.streamlit/secrets.toml
